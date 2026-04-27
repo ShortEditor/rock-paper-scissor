@@ -1,0 +1,79 @@
+*{
+    margin:0px;
+    padding:0px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+h1{
+    background-color: rgb(13, 13, 56);
+    color:#fff;
+    text-align: center;
+    height: 5rem;
+    line-height: 5rem;
+}
+.choices{
+    display:flex;
+    justify-content: center;
+    margin-top: 3rem;
+    gap: 2rem;
+}
+.choice img:hover{
+    border: 5px solid black;
+    opacity: 50%;
+    cursor:pointer;
+}
+.choice{
+    height: 150px;
+    width: 150px;
+    justify-content: center;
+}
+.choice img{
+    height:100%;
+    width:100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+    gap: 2rem;
+}
+.score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem; 
+    margin-top: 2rem;
+    height: 2rem;
+}
+.score-container p{
+    font-size: 2rem;
+}
+
+#user-score,#comp-score{
+    color: rgb(13, 13, 56);
+    font-size: 2rem;
+}
+
+.msg-container{
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+}
+#msg{
+    background-color: rgb(13, 13, 56);
+    color:white;
+    height: 3rem;
+    width: 10rem;
+    border-radius: 2rem;
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+#msg:hover{
+    opacity: 85%;
+}
